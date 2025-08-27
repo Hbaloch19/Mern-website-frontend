@@ -1,0 +1,165 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.about-page {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  background: #fdfdfd;
+  overflow-x: hidden;
+  padding: 100px 10%;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.about-hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-hero h1 {
+  font-size: 70px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #111;
+  position: relative;
+  display: inline-block;
+  animation: fadeDown 1.2s ease;
+}
+
+.about-hero h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #2575fc, #6a11cb);
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.about-hero p {
+  font-size: 22px;
+  margin-top: 20px;
+  color: #555;
+  opacity: 0.95;
+  animation: fadeUp 1.4s ease;
+}
+
+/* About Content */
+.about-content {
+  max-width: 850px;
+  margin: 0 auto 60px auto;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #555;
+  opacity: 0.95;
+  text-align: center;
+}
+
+/* Mission & Vision Section */
+.about-mission-vision {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto 80px auto;
+}
+
+.mission,
+.vision {
+  background: linear-gradient(135deg, #ff6a00, #ee0979, #2193b0, #6dd5ed);
+  background-size: 300% 300%;
+  animation: gradientMove 8s ease infinite;
+  color: #fff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  transition: all 0.4s ease;
+  cursor: default;
+}
+
+.mission:hover,
+.vision:hover {
+  transform: translateY(-12px) scale(1.05) rotate(-1deg);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+.mission h3,
+.vision h3 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.mission p,
+.vision p {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* Footer */
+.footer {
+  color: #000000;
+  padding: 15px 10px;
+  text-align: center;
+  border-top: 1px solid #e0e0e0;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  opacity: 0.85;
+}
+
+/* Gradient Animation */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Fade Animations */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 40px;
+  }
+
+  .about-hero p {
+    font-size: 16px;
+  }
+}
